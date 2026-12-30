@@ -38,4 +38,4 @@ def retrieve(query: str, top_k: int = 5, filename_filter: str | None = None) -> 
 
 if __name__ == "__main__":
     for hit in retrieve("How does incremental indexing avoid re-embedding?"):
-        print(f"{hit['score']:.3f} | {hit['filename']}: {hit['text'][:120]}")
+        print(f"{hit['score']:.3f} | {hit['filename']}: {hit['text']}")
